@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/praveen-7995/leetcode-solution/tree/master/0213-house-robber-ii) |
 | [0260-single-number-iii](https://github.com/praveen-7995/leetcode-solution/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/praveen-7995/leetcode-solution/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/praveen-7995/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-7995/leetcode-solution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/praveen-7995/leetcode-solution/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/praveen-7995/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/praveen-7995/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/praveen-7995/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/praveen-7995/leetcode-solution/tree/master/0042-trapping-rain-water) |
+| [0283-move-zeroes](https://github.com/praveen-7995/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/praveen-7995/leetcode-solution/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/praveen-7995/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/praveen-7995/leetcode-solution/tree/master/0455-assign-cookies) |
