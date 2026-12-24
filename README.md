@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/praveen-7995/leetcode-solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/praveen-7995/leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/praveen-7995/leetcode-solution/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/praveen-7995/leetcode-solution/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/praveen-7995/leetcode-solution/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/praveen-7995/leetcode-solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/praveen-7995/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -904,4 +905,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/praveen-7995/leetcode-solution/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/praveen-7995/leetcode-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
